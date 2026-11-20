@@ -1,6 +1,6 @@
 log_level: debug
 
-evm_rpc: wss://galactica-mainnet.g.alchemy.com/public
+evm_rpc: wss://rpc.galactica.com/ws
 
 db_backend: pebbledb
 

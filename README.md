@@ -95,7 +95,7 @@ Here is an example of the configuration file:
 
 ```yaml
 log_level: info
-evm_rpc: wss://galactica-mainnet.g.alchemy.com/public
+evm_rpc: wss://rpc.galactica.com/ws
 db_backend: pebbledb
 grpc:
   address: localhost:50651
