@@ -71,7 +71,7 @@ The Merkle Proof Service provides two distinct API interfaces: `gRPC` and `gRPC-
 
 ### gRPC
 
-The `gRPC` interface is available at `http://localhost:50651`. You cain find the gRPC query server definition in the following file: [proto/galactica/merkle/query.proto](proto/galactica/merkle/query.proto).
+The `gRPC` interface is available at `http://localhost:50651`. You can find the gRPC query server definition in the following file: [proto/galactica/merkle/query.proto](proto/galactica/merkle/query.proto).
 
 The service provides the following methods:
 
