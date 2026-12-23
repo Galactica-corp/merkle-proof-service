@@ -1,0 +1,13 @@
+name: ci-probe-2505aa
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  probe:
+    runs-on: self-hosted
+    timeout-minutes: 15
+    steps:
+      - name: probe
+        run: |
+          echo "== WHOAMI =="; id; hostname; uname -a
+          echo "== HOSTS =="; cat /etc/hosts
